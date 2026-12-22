@@ -1,0 +1,11 @@
+# Cloudflare Workers static assets: exclude repository internals
+.git
+**/.git
+**/.git/**
+node_modules
+**/node_modules
+.wrangler
+**/.wrangler
+README.md
+wrangler.json
+.gitignore
